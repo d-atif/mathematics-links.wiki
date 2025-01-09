@@ -1,0 +1,16 @@
+## Category theory in machine learning
+1. [Algebraic Dynamical Systems in Machine Learning, Iolo Jones](https://link.springer.com/article/10.1007/s10485-023-09762-9)
+2. [Categorical Foundations of Gradient-Based Learning, Crutwell](https://arxiv.org/pdf/2103.01931)
+
+## Topology&Data(ML, data analysis, big data)
+1. [Sheaves: A Topological Approach to Big Data, Linas Vepstas](https://arxiv.org/pdf/1901.01341)
+2. [Topological data analysis on nlab](https://ncatlab.org/nlab/show/topological+data+analysis)
+3. [Beyond Euclid: An Illustrated Guide to Modern Machine Learning with Geometric, Topological, and Algebraic Structures](https://arxiv.org/pdf/2407.09468)
+4. [Topological Data Analysis for Neural Network Analysis: A Comprehensive Survey](https://arxiv.org/pdf/2312.05840)
+5. [TopoX: A Suite of Python Packages for Machine Learning on Topological Domains](https://arxiv.org/pdf/2402.02441)
+
+## Applied category theory (in general)
+1. [Applied Category Theory in the Wolfram Language using Categorica I: Diagrams, Functors and Fibrations, Jonathan Gorard](https://arxiv.org/pdf/2403.16269)
+
+## Miscellaneous 
+1. [Computational Geometry lecture notes at ETH by Bernd Gärtner, Michael Hoffmann](https://ti.inf.ethz.ch/ew/Lehre/CG13/lecture/cg-2013.pdf)
