@@ -14,3 +14,6 @@
 
 ## Miscellaneous 
 1. [Computational Geometry lecture notes at ETH by Bernd Gärtner, Michael Hoffmann](https://ti.inf.ethz.ch/ew/Lehre/CG13/lecture/cg-2013.pdf)
+
+## Companies
+1. [Conexus](https://conexus.com/), uses CT in data integration (heard about it in a talk by John Baez)
