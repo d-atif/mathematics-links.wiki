@@ -1,1 +1,1 @@
-Welcome to the mathematics-links wiki!
+use sidebar for navigation! GL
