@@ -1,6 +1,7 @@
 ## Category theory in machine learning
 1. [Algebraic Dynamical Systems in Machine Learning, Iolo Jones](https://link.springer.com/article/10.1007/s10485-023-09762-9)
 2. [Categorical Foundations of Gradient-Based Learning, Crutwell](https://arxiv.org/pdf/2103.01931)
+3. [Stochastic Neural Network Symmetrisation in Markov Categories, by Rob Cornish](https://arxiv.org/pdf/2406.11814)
 
 ## Topology&Data(ML, data analysis, big data)
 1. [Sheaves: A Topological Approach to Big Data, Linas Vepstas](https://arxiv.org/pdf/1901.01341)
