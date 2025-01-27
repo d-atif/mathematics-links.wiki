@@ -1,1 +1,6 @@
+## Textbooks etc.
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
+
+## HoTT and philosophy ([structuralism](https://ncatlab.org/nlab/show/structuralism))
+1. [Expressing ‘the structure of’ in homotopy type theory, David Corfield](https://ncatlab.org/davidcorfield/files/TheStructure3.pdf)
+2. [Structuralism, Invariance, and Univalence, Steve Awodey](https://www.andrew.cmu.edu/user/awodey/preprints/siu.pdf)
