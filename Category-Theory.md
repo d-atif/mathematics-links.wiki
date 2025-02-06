@@ -1,4 +1,5 @@
 1. [Physics, Topology, Logic and Computation: A Rosetta Stone  by John C. Baez, Mike Stay](https://arxiv.org/pdf/0903.0340)
+2. [Diagonal arguments and cartesian closed categories, F. William Lawvere](https://www.emis.de/journals/TAC/reprints/articles/15/tr15.pdf)
 
 ## Topos theory
 
