@@ -4,3 +4,6 @@
 ## Topos theory
 
 1. [Topos Theory in a Nutshell, by John Baez](https://math.ucr.edu/home/baez/topos.html)
+
+## Categorical logic
+1. [Categorical logic from a categorical point of view, Michael Shulman](https://mikeshulman.github.io/catlog/catlog.pdf)
