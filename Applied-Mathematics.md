@@ -9,6 +9,7 @@
 3. [Beyond Euclid: An Illustrated Guide to Modern Machine Learning with Geometric, Topological, and Algebraic Structures](https://arxiv.org/pdf/2407.09468)
 4. [Topological Data Analysis for Neural Network Analysis: A Comprehensive Survey](https://arxiv.org/pdf/2312.05840)
 5. [TopoX: A Suite of Python Packages for Machine Learning on Topological Domains](https://arxiv.org/pdf/2402.02441)
+6. [Topological Data Analysis: Concepts, Computation, and Applications in Chemical Engineering &mdash; Alexander D. Smith, Paweł Dłotko and Victor M. Zavala](https://arxiv.org/pdf/2006.03173)
 
 ## Applied category theory (in general)
 1. [Applied Category Theory in the Wolfram Language using Categorica I: Diagrams, Functors and Fibrations, Jonathan Gorard](https://arxiv.org/pdf/2403.16269)
