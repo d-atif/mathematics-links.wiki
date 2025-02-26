@@ -1,1 +1,0 @@
-1. [An Interview with F. William Lawvere by Clementino and Picado](https://lawverearchives.com/wp-content/uploads/2024/12/Interview-by-Clementino-and-Picado.pdf)

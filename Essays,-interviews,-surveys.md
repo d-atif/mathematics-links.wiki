@@ -1,0 +1,2 @@
+1. [An Interview with F. William Lawvere by Clementino and Picado](https://lawverearchives.com/wp-content/uploads/2024/12/Interview-by-Clementino-and-Picado.pdf)
+2. [Mathematics in the 20th century, Sir Michael Atiyah](https://marktomforde.com/academic/miscellaneous/images/atiyah20thcentury.pdf)
