@@ -21,3 +21,4 @@
 
 ## Companies
 1. [Conexus](https://conexus.com/), uses CT in data integration (heard about it in a talk by John Baez)
+2. [A comprehensive list of companies/startups/etc using CT in ML/AI, blog post by John Baez](https://johncarlosbaez.wordpress.com/2025/02/08/category-theorists-in-ai/)
