@@ -8,6 +8,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 ## Topos theory
 
 1. [Topos Theory in a Nutshell, by John Baez](https://math.ucr.edu/home/baez/topos.html)
+2. [Topos theoretic methods in geometry, a collection of articles edited by A. Kock](https://dmitripavlov.org/scans/kock.pdf)
 
 ## Categorical logic
 1. [Categorical logic from a categorical point of view, Michael Shulman](https://mikeshulman.github.io/catlog/catlog.pdf)
