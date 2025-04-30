@@ -3,6 +3,7 @@
 2. [Categorical Foundations of Gradient-Based Learning, Crutwell](https://arxiv.org/pdf/2103.01931)
 3. [Stochastic Neural Network Symmetrisation in Markov Categories, by Rob Cornish](https://arxiv.org/pdf/2406.11814)
 4. [Learning is a Kan extension, Matthew Pugh et al.](https://www.arxiv.org/pdf/2502.13810)
+5. [An enriched category theory of language: from syntax to semantics, Tai-Danae Bradley et al.](https://arxiv.org/abs/2106.07890)
 
 ## Topology&Data(ML, data analysis, big data)
 1. [Sheaves: A Topological Approach to Big Data, Linas Vepstas](https://arxiv.org/pdf/1901.01341)
