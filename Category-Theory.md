@@ -14,3 +14,6 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 
 ## Categorical logic
 1. [Categorical logic from a categorical point of view, Michael Shulman](https://mikeshulman.github.io/catlog/catlog.pdf)
+
+## Cognitive Science (psychology etc.)
+1. [What is category theory to cognitive science? Compositional representation and comparison, Steven Phillips](https://pmc.ncbi.nlm.nih.gov/articles/PMC9716143/)
