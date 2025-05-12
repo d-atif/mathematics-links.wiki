@@ -4,3 +4,6 @@
 ## HoTT and philosophy ([structuralism](https://ncatlab.org/nlab/show/structuralism))
 1. [Expressing ‘the structure of’ in homotopy type theory, David Corfield](https://ncatlab.org/davidcorfield/files/TheStructure3.pdf)
 2. [Structuralism, Invariance, and Univalence, Steve Awodey](https://www.andrew.cmu.edu/user/awodey/preprints/siu.pdf)
+
+## Applications etc.
+1. [Homotopical Entropy, Andrés Ortiz-Muñoz](https://arxiv.org/pdf/2501.10672)
