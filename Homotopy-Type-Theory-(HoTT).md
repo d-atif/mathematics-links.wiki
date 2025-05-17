@@ -1,5 +1,5 @@
 ## Introductory expos, presentations
-1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)[^1]
+1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)
 
 ## Textbooks etc.
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
@@ -10,6 +10,3 @@
 
 ## Applications etc.
 1. [Homotopical Entropy, Andrés Ortiz-Muñoz](https://arxiv.org/pdf/2501.10672)
-
-
-[^1]: duplicate entry from the Topology section, since it's a presentation both about homotopy and algebraic topology
