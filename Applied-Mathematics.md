@@ -17,6 +17,9 @@
 ## Applied category theory (in general)
 1. [Applied Category Theory in the Wolfram Language using Categorica I: Diagrams, Functors and Fibrations, Jonathan Gorard](https://arxiv.org/pdf/2403.16269)
 
+## Topology&CS
+1. [Applications of topology in computer algorithms, Rastislav Telgarsky](https://arxiv.org/abs/1201.4179)
+
 ## Miscellaneous 
 1. [Computational Geometry lecture notes at ETH by Bernd Gärtner, Michael Hoffmann](https://ti.inf.ethz.ch/ew/Lehre/CG13/lecture/cg-2013.pdf)
 
