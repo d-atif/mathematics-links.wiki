@@ -1,2 +1,3 @@
 1. [An Interview with F. William Lawvere by Clementino and Picado](https://lawverearchives.com/wp-content/uploads/2024/12/Interview-by-Clementino-and-Picado.pdf)
 2. [Mathematics in the 20th century, Sir Michael Atiyah](https://marktomforde.com/academic/miscellaneous/images/atiyah20thcentury.pdf)
+3. [We Do Not Choose Mathematics as Our Profession, It Chooses Us:Interview with Yuri Manin by Mikhail Gelfand](https://www.ams.org/notices/200910/rtx091001268p.pdf)
