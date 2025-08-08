@@ -1,5 +1,8 @@
 ## Introductory expos
 1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)
 
+## Homotopy
+1. [An elementary illustrated introduction to simplicial sets, Greg Friedman](https://arxiv.org/pdf/0809.4221)
+
 ## Misc
 1. [Open Challenges in Illustrating Geometry & Topology](https://www.cs.cmu.edu/~kmcrane/VisualizationChallenges/)
