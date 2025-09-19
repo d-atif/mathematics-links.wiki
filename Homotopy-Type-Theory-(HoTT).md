@@ -1,10 +1,10 @@
-## Introductory expos, presentations
+## Introductory expos, presentations, lecture notes
 1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)
 2. [Homotopical trinitarianism: A perspective on homotopy type theory, Mike Shulman](https://ncatlab.org/nlab/files/ShulmanHomotopicalTrinitarianism.pdf)
-3. [Introduction to Univalent Foundations of Mathematics with Agda, Martin H. Escardo](https://martinescardo.github.io/HoTT-UF-in-Agda-Lecture-Notes/)
 
-## Textbooks etc.
+## Textbooks, lecture notes etc.
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
+2. [Introduction to Univalent Foundations of Mathematics with Agda, Martin H. Escardo](https://martinescardo.github.io/HoTT-UF-in-Agda-Lecture-Notes/)
 
 ## HoTT and philosophy ([structuralism](https://ncatlab.org/nlab/show/structuralism))
 1. [Expressing ‘the structure of’ in homotopy type theory, David Corfield](https://ncatlab.org/davidcorfield/files/TheStructure3.pdf)
