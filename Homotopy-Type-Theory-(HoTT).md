@@ -9,6 +9,9 @@
 ## Papers
 1. [The groupoid interpretation of type theory; Martin Hoffman, Thomas Streicher](https://ncatlab.org/nlab/files/HofmannStreicherGroupoidInterpretation.pdf)
 
+## Mathematics done in HoTT
+1. [Symmetry - book](https://unimath.github.io/SymmetryBook/book.pdf)
+
 ## HoTT and philosophy ([structuralism](https://ncatlab.org/nlab/show/structuralism))
 1. [Expressing ‘the structure of’ in homotopy type theory, David Corfield](https://ncatlab.org/davidcorfield/files/TheStructure3.pdf)
 2. [Structuralism, Invariance, and Univalence, Steve Awodey](https://www.andrew.cmu.edu/user/awodey/preprints/siu.pdf)
