@@ -6,7 +6,7 @@
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
 2. [Introduction to Univalent Foundations of Mathematics with Agda, Martin H. Escardo](https://martinescardo.github.io/HoTT-UF-in-Agda-Lecture-Notes/)
 
-## Central papers
+## Papers
 1. [The groupoid interpretation of type theory; Martin Hoffman, Thomas Streicher](https://ncatlab.org/nlab/files/HofmannStreicherGroupoidInterpretation.pdf)
 
 ## HoTT and philosophy ([structuralism](https://ncatlab.org/nlab/show/structuralism))
