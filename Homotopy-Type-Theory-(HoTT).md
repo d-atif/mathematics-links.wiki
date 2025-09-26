@@ -2,6 +2,7 @@
 1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)
 2. [Homotopical trinitarianism: A perspective on homotopy type theory, Mike Shulman](https://ncatlab.org/nlab/files/ShulmanHomotopicalTrinitarianism.pdf)
 3. [Homotopy type theory: the logic of space, Mike Shulman](https://arxiv.org/abs/1703.03007)
+4. [The Origins and Motivations of Univalent Foundations, Vladimir Voevodsky](https://www.ias.edu/ideas/2014/voevodsky-origins)
 
 ## Textbooks, lecture notes etc.
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
