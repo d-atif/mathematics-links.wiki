@@ -6,3 +6,6 @@
 
 ## Misc
 1. [Open Challenges in Illustrating Geometry & Topology](https://www.cs.cmu.edu/~kmcrane/VisualizationChallenges/)
+
+## Applications
+1. [Topological Optimisation of Rod-Stirring Devices, Matthew D. Finn](https://arxiv.org/pdf/1004.0639)
