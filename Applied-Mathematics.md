@@ -20,6 +20,9 @@
 ## Topology&CS
 1. [Applications of topology in computer algorithms, Rastislav Telgarsky](https://arxiv.org/abs/1201.4179)
 
+## Topology&Engineering
+1. [Topological Optimisation of Rod-Stirring Devices, Matthew D. Finn](https://arxiv.org/pdf/1004.0639)
+
 ## Miscellaneous 
 1. [Computational Geometry lecture notes at ETH by Bernd Gärtner, Michael Hoffmann](https://ti.inf.ethz.ch/ew/Lehre/CG13/lecture/cg-2013.pdf)
 
