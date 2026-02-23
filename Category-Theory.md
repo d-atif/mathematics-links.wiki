@@ -6,6 +6,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 3. [Hoàng Xuân Sính's Thesis: Categorifying Group Theory, John C. Baez](https://arxiv.org/pdf/2308.05119)
 4. [The Mathematics of Text Structure, Bob Coecke](https://arxiv.org/pdf/1904.03478)
 5. [Pattern runs on matter: The free monad monad as a module over the cofree comonad comonad, Sophie Libkind and David I. Spivak](https://arxiv.org/pdf/2404.16321)
+6. [What is a concept?, Joseph Goguen](https://cseweb.ucsd.edu/~goguen/pps/iccs05.pdf)
 
 ## Topos theory
 
