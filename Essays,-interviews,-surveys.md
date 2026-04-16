@@ -3,3 +3,5 @@
 3. [We Do Not Choose Mathematics as Our Profession, It Chooses Us: Interview with Yuri Manin by Mikhail Gelfand](https://www.ams.org/notices/200910/rtx091001268p.pdf)
 4. [The Origins and Motivations of Univalent Foundations, Vladimir Voevodsky](https://www.ias.edu/ideas/2014/voevodsky-origins)
 5. [On proof and progress in mathematics, William P. Thurston](https://arxiv.org/pdf/math/9404236)
+
+6. [Is math big or small? by Elliot Kienzle](https://chessapig.github.io/talks/Big-Small)
