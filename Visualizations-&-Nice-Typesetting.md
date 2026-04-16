@@ -4,6 +4,7 @@
 3. [Equilibrium exposition, Keenan Crane](https://x.com/keenanisalive/status/1857104230856941905)
 4. [Homotopical topology, Anatoly Fomenko](https://www.cimat.mx/~gil/docencia/2020/topologia_diferencial/[Fomenko,Fuchs]Homotopical_Topology(2016).pdf)
 5. [No complete problem for constant-cost randomised communication, slides by Nathan Harms](https://www.harmless.ink/arts/stoc2024/slides.pdf)
+6. [Is math big or small? by Elliot Kienzle](https://chessapig.github.io/talks/Big-Small)
 
 ## Typesetting
 1. [Jacob Neumann PhD thesis](https://jacobneu.phd/)
