@@ -1,0 +1,1 @@
+1. [The fundamental theorem of calculus point-free, with applications to exponentials and logarithms, Steven Vickers](https://arxiv.org/pdf/2312.05228)
