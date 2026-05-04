@@ -6,6 +6,7 @@
 5. [No complete problem for constant-cost randomised communication, slides by Nathan Harms](https://www.harmless.ink/arts/stoc2024/slides.pdf)
 6. [Is math big or small? by Elliot Kienzle](https://chessapig.github.io/talks/Big-Small)
 7. [Puzzling through exact sequences, Ravi Vakil](https://www.3blue1brown.com/assets/PuzzlingThroughExactSequences-BKude_FX.pdf)
+8. [Behind The Scenes: Diagramming and Educational Illustrations, Nicole Feng (Keenan Crane group style visuals)](https://m.youtube.com/playlist?list=PLL92o2EfP5sR0od16ysdlVYhx5BaLl9YH)
 
 ## Typesetting
 1. [Jacob Neumann PhD thesis](https://jacobneu.phd/)
