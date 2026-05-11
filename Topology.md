@@ -8,9 +8,10 @@
 
 ## Homotopy
 1. [An elementary illustrated introduction to simplicial sets, Greg Friedman](https://arxiv.org/pdf/0809.4221)
+2. [Group theory for homotopy theorists, Achim Krause and Thomas Nikolaus](https://www.uni-muenster.de/IVV5WS/WebHop/user/nikolaus/Papers/Group%20theory.pdf)
 
 ## Misc
 1. [Open Challenges in Illustrating Geometry & Topology](https://www.cs.cmu.edu/~kmcrane/VisualizationChallenges/)
 
-## Applications
+## Applications (see more in [Applied Mathemtics section](https://github.com/d-atif/mathematics-links/wiki/Applied-Mathematics))
 1. [Topological Optimisation of Rod-Stirring Devices, Matthew D. Finn](https://arxiv.org/pdf/1004.0639)
