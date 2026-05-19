@@ -11,6 +11,9 @@
 2. [Group theory for homotopy theorists, Achim Krause and Thomas Nikolaus](https://www.uni-muenster.de/IVV5WS/WebHop/user/nikolaus/Papers/Group%20theory.pdf)
 3. [An introduction to the category of spectra, N. P. Strickland](https://arxiv.org/pdf/2001.08196)
 
+## Topology in differential geometry
+1. [Notes on Basic 3-Manifold Topology, A. Hatcher](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf)
+
 ## Misc
 1. [Open Challenges in Illustrating Geometry & Topology](https://www.cs.cmu.edu/~kmcrane/VisualizationChallenges/)
 
