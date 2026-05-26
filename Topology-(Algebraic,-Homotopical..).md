@@ -13,6 +13,7 @@
 
 ## Topology in differential geometry
 1. [Notes on Basic 3-Manifold Topology, A. Hatcher](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf)
+2. [Geometrisation of 3-manifolds, Bruno Martelli](https://arxiv.org/abs/2605.23679)
 
 ## Misc
 1. [Open Challenges in Illustrating Geometry & Topology](https://www.cs.cmu.edu/~kmcrane/VisualizationChallenges/)
