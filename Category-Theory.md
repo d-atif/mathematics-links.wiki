@@ -15,6 +15,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 2. [Topos theoretic methods in geometry, a collection of articles edited by A. Kock](https://dmitripavlov.org/scans/kock.pdf)
 3. [Compilation of literature on Topos theory, by E. Patterson](https://www.epatters.org/wiki/algebra/topos-theory)
 4.[An informal introduction to topos theory, Tom Leinster](https://arxiv.org/pdf/1012.5647)
+5. [Topo-logie, Anel, Joyal](http://mathieu.anel.free.fr/mat/doc/Anel-Joyal-Topo-logie.pdf#page70)
 
 ## Categorical logic
 1. [Categorical logic from a categorical point of view, Michael Shulman](https://mikeshulman.github.io/catlog/catlog.pdf)
