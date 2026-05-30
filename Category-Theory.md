@@ -20,6 +20,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 ## Categorical logic
 1. [Categorical logic from a categorical point of view, Michael Shulman](https://mikeshulman.github.io/catlog/catlog.pdf)
 2. [Retracing some paths in categorical semantics: From process-propositions-as-types to categorified reals and computers, Dusko Pavlovic](https://arxiv.org/pdf/2007.10057v3)
+3. [Ultraconvergence spaces exposed, Sam van Gool](https://www.samvangool.net/ucspacesexposed.pdf)
 
 ## OO Categories
 1. [Axioms for higher category theory, Christian Sattler & David Wärn](https://dwarn.se/slides/7wftop.pdf)
