@@ -4,3 +4,5 @@
 4. [Using Monoidal Categories in the Transformational Study of Musical Time-Spans and Rhythms, Alexandre Popoff](https://arxiv.org/pdf/1305.7192)
 5. [Mathieu Anel](http://mathieu.anel.free.fr/)
 6. [Ingo Blechschmidt](https://www.ingo-blechschmidt.eu/)
+7. [David Madore diary](http://www.madore.org/~david/math/diary.pdf)
+8. [Thomas Streicher diary](https://www2.mathematik.tu-darmstadt.de/~streicher/mixed.pdf)
