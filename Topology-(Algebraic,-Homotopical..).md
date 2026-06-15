@@ -11,6 +11,9 @@
 2. [Group theory for homotopy theorists, Achim Krause and Thomas Nikolaus](https://www.uni-muenster.de/IVV5WS/WebHop/user/nikolaus/Papers/Group%20theory.pdf)
 3. [An introduction to the category of spectra, N. P. Strickland](https://arxiv.org/pdf/2001.08196)
 
+## Topology and Number theory
+1. [Knots and Primes, Chao Li, Charmaine Sia](https://www.math.columbia.edu/~chaoli/tutorial2012/knots-and-primes.pdf)
+
 ## Topology in differential geometry
 1. [Notes on Basic 3-Manifold Topology, A. Hatcher](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf)
 2. [Geometrisation of 3-manifolds, Bruno Martelli](https://arxiv.org/abs/2605.23679)
