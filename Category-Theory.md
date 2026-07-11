@@ -8,6 +8,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 5. [Pattern runs on matter: The free monad monad as a module over the cofree comonad comonad, Sophie Libkind and David I. Spivak](https://arxiv.org/pdf/2404.16321)
 6. [What is a concept?, Joseph Goguen](https://cseweb.ucsd.edu/~goguen/pps/iccs05.pdf)
 7. [Metric spaces, generalized logic, and closed categories, Lawvere](http://www.tac.mta.ca/tac/reprints/articles/1/tr1.pdf)
+8. [Why double categories? Evan Patterson](https://topos.institute/blog/2024-01-15-why-double-categories-part-1/)
 
 ## Topos theory
 
