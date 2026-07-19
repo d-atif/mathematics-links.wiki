@@ -1,1 +1,2 @@
 1. [FRACTURED STRUCTURES IN CONDENSED MATHEMATICS, NIMA RASEKH AND QI ZHU](https://arxiv.org/pdf/2603.09618)
+2. [LECTURE NOTES ON TOPOI AND CONDENSED MATH, JOHANNES ANSCHÜTZ](https://janschuetz.perso.math.cnrs.fr/lehre/lecture_notes_topcond.pdf)
