@@ -9,6 +9,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 6. [What is a concept?, Joseph Goguen](https://cseweb.ucsd.edu/~goguen/pps/iccs05.pdf)
 7. [Metric spaces, generalized logic, and closed categories, Lawvere](http://www.tac.mta.ca/tac/reprints/articles/1/tr1.pdf)
 8. [Why double categories? Evan Patterson](https://topos.institute/blog/2024-01-15-why-double-categories-part-1/)
+9. [What can category theory do for probability theory? Tobias Fritz](https://categorytheory.zulipchat.com/user_uploads/21317/EL52xQd-6MtgNigsJRJsAXnt/markov_cats_ct.pdf)
 
 ## Topos theory
 
