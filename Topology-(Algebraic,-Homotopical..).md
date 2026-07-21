@@ -1,7 +1,8 @@
 
 
-## Introductory expos
+## Introductory expos, surveys...
 1. [The Rise and Spread of Algebraic Topology, a presentation by John Baez](https://math.ucr.edu/home/baez/alg_top/alg_top_web.pdf)
+2. [A Very Brief Introduction to Stable Homotopy Theory, Jonathan Beardsley](https://www.jonathanbeardsley.com/RomeSurveyLecture.pdf)
 
 ## Papers
 1. [Conway's ZIP proof (of the classification theorem), George K. Francis](https://new.math.uiuc.edu/zipproof/zipproof.pdf)
