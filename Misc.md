@@ -6,3 +6,4 @@
 6. [Ingo Blechschmidt](https://www.ingo-blechschmidt.eu/)
 7. [David Madore diary](http://www.madore.org/~david/math/diary.pdf)
 8. [Thomas Streicher diary](https://www2.mathematik.tu-darmstadt.de/~streicher/mixed.pdf)
+9. [Unifying Boolean and Algebraic Descriptive Complexity, Morgan Rogers et al](https://drops.dagstuhl.de/storage/00lipics/lipics-vol337-fscd2025/LIPIcs.FSCD.2025.13/LIPIcs.FSCD.2025.13.pdf)
