@@ -27,5 +27,9 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 ## OO Categories
 1. [Axioms for higher category theory, Christian Sattler & David Wärn](https://dwarn.se/slides/7wftop.pdf)
 
+## Categorification
+1. [Objects of Categories as Complex Numbers, Fiore, Leinster](https://arxiv.org/pdf/math/0212377)
+2. [Category theory and arithmetical identities](https://mathoverflow.net/questions/376175/category-theory-and-arithmetical-identities)
+
 ## Cognitive Science (psychology etc.)
 1. [What is category theory to cognitive science? Compositional representation and comparison, Steven Phillips](https://pmc.ncbi.nlm.nih.gov/articles/PMC9716143/)
