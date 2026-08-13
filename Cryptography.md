@@ -1,1 +1,2 @@
 1. [How to Explain Zero-Knowledge Protocols to Your Children](https://link.springer.com/content/pdf/10.1007/0-387-34805-0_60.pdf)
+2. [A quick look at zero-knowledge proofs, Max Bernstein and Chris Gregory](https://bernsteinbear.com/blog/zkp/)
