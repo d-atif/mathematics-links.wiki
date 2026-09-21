@@ -8,3 +8,4 @@
 8. [Thomas Streicher diary](https://www2.mathematik.tu-darmstadt.de/~streicher/mixed.pdf)
 9. [Unifying Boolean and Algebraic Descriptive Complexity, Morgan Rogers et al](https://drops.dagstuhl.de/storage/00lipics/lipics-vol337-fscd2025/LIPIcs.FSCD.2025.13/LIPIcs.FSCD.2025.13.pdf)
 10. [Constructive Reverse Mathematics, Hannes Diener](https://arxiv.org/pdf/1804.05495)
+11. [A beginner’s guide to forcing, Timothy Y. Chow](https://timothychow.net/forcing.pdf)
