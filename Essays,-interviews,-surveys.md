@@ -5,3 +5,4 @@
 5. [On proof and progress in mathematics, William P. Thurston](https://arxiv.org/pdf/math/9404236)
 
 6. [Is math big or small? by Elliot Kienzle](https://chessapig.github.io/talks/Big-Small)
+7. [Learning from Nature, John Baez](https://categorytheory.zulipchat.com/user_uploads/21317/VPKpdR9252oMYnXMVrSRJSz4/baez_un.pdf)
