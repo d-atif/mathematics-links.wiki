@@ -3,6 +3,7 @@
 2. [Homotopical trinitarianism: A perspective on homotopy type theory, Mike Shulman](https://ncatlab.org/nlab/files/ShulmanHomotopicalTrinitarianism.pdf)
 3. [Homotopy type theory: the logic of space, Mike Shulman](https://arxiv.org/abs/1703.03007)
 4. [The Origins and Motivations of Univalent Foundations, Vladimir Voevodsky](https://www.ias.edu/ideas/2014/voevodsky-origins)
+5. Introduction to homotopy type theory / univalent foundations by Tom de Jong; parts: [1](https://tdejong.com/talks/PC-2026-1.pdf), [2](https://tdejong.com/talks/PC-2026-2.pdf), [3](https://tdejong.com/talks/PC-2026-3.pdf)
 
 ## Textbooks, lecture notes etc.
 1. [Introduction to Homotopy Type Theory, Egbert Rĳke](https://arxiv.org/pdf/2212.11082) (generally regarded as one of the best introductions to HoTT)
