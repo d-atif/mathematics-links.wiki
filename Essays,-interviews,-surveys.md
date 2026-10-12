@@ -6,3 +6,4 @@
 
 6. [Is math big or small? by Elliot Kienzle](https://chessapig.github.io/talks/Big-Small)
 7. [Learning from Nature, John Baez](https://categorytheory.zulipchat.com/user_uploads/21317/VPKpdR9252oMYnXMVrSRJSz4/baez_un.pdf)
+8. [Topology and Logic as a Source of Algebra, Saunders Mac Lane](https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society-new-series/volume-82/issue-1/Topology-and-logic-as-a-source-of-algebra/bams/1183537593.full)
