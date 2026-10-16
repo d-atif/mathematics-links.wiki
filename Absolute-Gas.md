@@ -1,1 +1,2 @@
-1. [DRAGON CURVES IN LITTLEWOOD ROOTS, MARCUS MICHELEN AND OREN YAKIR](https://arxiv.org/pdf/2606.25440)
+1. [Knots and Primes, Chao Li, Charmaine Sia](https://www.julianlyczak.nl/seminar/knots2016-files/knots_and_primes.pdf)
+2. [DRAGON CURVES IN LITTLEWOOD ROOTS, MARCUS MICHELEN AND OREN YAKIR](https://arxiv.org/pdf/2606.25440)
