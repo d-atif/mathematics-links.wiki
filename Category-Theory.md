@@ -32,6 +32,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 ## Categorification
 1. [Objects of Categories as Complex Numbers, Fiore, Leinster](https://arxiv.org/pdf/math/0212377)
 2. [Category theory and arithmetical identities](https://mathoverflow.net/questions/376175/category-theory-and-arithmetical-identities)
+3. [Categorification of Fourier Theory, a talk by Lurie](https://www.youtube.com/watch?v=w3f8KEcv4RE)
 
 ## Cognitive Science (psychology etc.)
 1. [What is category theory to cognitive science? Compositional representation and comparison, Steven Phillips](https://pmc.ncbi.nlm.nih.gov/articles/PMC9716143/)
