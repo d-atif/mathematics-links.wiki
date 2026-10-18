@@ -24,9 +24,10 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 2. [Retracing some paths in categorical semantics: From process-propositions-as-types to categorified reals and computers, Dusko Pavlovic](https://arxiv.org/pdf/2007.10057v3)
 3. [Ultraconvergence spaces exposed, Sam van Gool](https://www.samvangool.net/ucspacesexposed.pdf)
 
-## OO Categories
+## Higher Categories
 1. [Axioms for higher category theory, Christian Sattler & David Wärn](https://dwarn.se/slides/7wftop.pdf)
 2. [A survey of definitions of n-category, Tom Leinster](https://tac.mta.ca/tac/volumes/10/1/10-01abs.html)
+3. [Higher Categories and Homotopical Algebra by Denis-Charles Cisinski](https://cisinski.app.uni-regensburg.de/CatLR.pdf)
 
 ## Categorification
 1. [Objects of Categories as Complex Numbers, Fiore, Leinster](https://arxiv.org/pdf/math/0212377)
