@@ -26,6 +26,7 @@ _(for **applied** category theory go [here](https://github.com/d-atif/mathematic
 
 ## OO Categories
 1. [Axioms for higher category theory, Christian Sattler & David Wärn](https://dwarn.se/slides/7wftop.pdf)
+2. [A survey of definitions of n-category, Tom Leinster](https://tac.mta.ca/tac/volumes/10/1/10-01abs.html)
 
 ## Categorification
 1. [Objects of Categories as Complex Numbers, Fiore, Leinster](https://arxiv.org/pdf/math/0212377)
