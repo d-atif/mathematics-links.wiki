@@ -3,3 +3,4 @@
 3. [Whitehead's point-free geometry](https://en.wikipedia.org/wiki/Whitehead's_point-free_geometry)
 4. [Fosco Loregian research statement](https://tetrapharmakon.github.io/stuff/res-plan.pdf)
 5. [Joshua Meyers - ACT](https://meygerjos.com/act)
+6. [The Mathematics of Questions, Ruadhan O’Flanagan](https://arxiv.org/pdf/2503.18992)
