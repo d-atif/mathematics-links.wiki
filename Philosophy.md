@@ -4,3 +4,4 @@
 4. [Fosco Loregian research statement](https://tetrapharmakon.github.io/stuff/res-plan.pdf)
 5. [Joshua Meyers - ACT](https://meygerjos.com/act)
 6. [The Mathematics of Questions, Ruadhan O’Flanagan](https://arxiv.org/pdf/2503.18992)
+7. [Narrative and the Rationality of Mathematical Practice, D. Corfield](https://ncatlab.org/davidcorfield/show/Narrative+and+the+Rationality+of+Mathematical+Practice)
