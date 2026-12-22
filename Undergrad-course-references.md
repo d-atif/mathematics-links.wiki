@@ -2,3 +2,4 @@
 2. [Discrete Mathematics by Jon Sterling (forester)](https://cl-discmath.jonmsterling.com/index/)
 3. [Foundations of Computer Science, Anil Madhavapeddy, Cambridge (forester)](https://www.cl.cam.ac.uk/teaching/2627/FoundsCS/forest/index/index.xml)
 4. [Abel’s Theorem in Problems & Solutions (ie. Group theory and Complex numbers), V.B. Alekseev, translation by Sujit Nair](https://staff.math.su.se/shapiro/Articles/AbelNew.pdf)
+5. [Galois theory, Tom Leinster](https://arxiv.org/pdf/2408.07499)
